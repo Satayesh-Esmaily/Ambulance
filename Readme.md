@@ -21,17 +21,10 @@ Ambulance Rescue is a driving and rescue game where you play as an ambulance dri
 
 📸 Screenshots
 
-1. Main Gameplay
+<img width="1398" height="786" alt="image" src="https://github.com/user-attachments/assets/08d5a8c0-2df8-4547-baa4-b73a42c3d2fc" />
+<img width="1404" height="782" alt="image" src="https://github.com/user-attachments/assets/8eecd43e-8cfa-4987-b419-38ce03baeb17" />
+<img width="1521" height="813" alt="image" src="https://github.com/user-attachments/assets/8536d6cb-fb60-4acf-980d-a0ef4acd886b" />
 
-
-
-2. City Environment
-
-"City Screenshot" (screenshots/screenshot-2.png)
-
-3. Rescue Gameplay
-
-"Rescue Screenshot" (screenshots/screenshot-3.png)
 
 🎯 Objective
 
